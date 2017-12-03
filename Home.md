@@ -8,3 +8,6 @@
        <p>Card Text</p>
        <button>button</button>
     </div>
+### Html Page Include
+
+    <div include="example.com/page/to/include/" id="target"></div>
